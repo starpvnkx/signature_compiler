@@ -1,0 +1,44 @@
+# --- Java ---
+*.class
+*.jar
+*.war
+
+# --- Haskell (GHC) ---
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+*.hie
+*.p_o
+*.p_hi
+# The compiled program: ghc MyMap.hs produces a file named exactly "MyMap"
+/MyMap
+
+# Haskell build tools (if you ever use cabal or stack)
+dist/
+dist-newstyle/
+.stack-work/
+.cabal-sandbox/
+cabal.sandbox.config
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- General object, linker and executable files ---
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.elf
+*.map
+
+# --- Editor and OS clutter ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
