@@ -12,7 +12,7 @@
 *.p_o
 *.p_hi
 # The compiled program: ghc MyMap.hs produces a file named exactly "MyMap"
-/MyMap
+/myMap
 
 # Haskell build tools (if you ever use cabal or stack)
 dist/
